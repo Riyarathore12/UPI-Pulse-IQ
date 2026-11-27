@@ -1,0 +1,14 @@
+pulse/
+*.parquet
+__pycache__/
+.env
+
+pulse/
+*.parquet
+*.zip
+*.db
+*.sqlite
+*.log
+.env
+__pycache__/
+.ipynb_checkpoints/
